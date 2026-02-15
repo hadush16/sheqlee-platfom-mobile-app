@@ -1,0 +1,76 @@
+name: shqlee_free
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.1.0
+  url_launcher: ^6.2.5
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  flutter_svg: ^2.2.3
+  custom_refresh_indicator: ^4.0.1
+  file_picker: ^10.3.8
+  dio: ^5.9.0
+  dropdown_button2: ^2.3.9
+  get_time_ago: ^2.3.2
+  timeago: ^3.7.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: 2.3.10
+
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/1000005407.jpg"
+  # For Android 8.0+, it's recommended to use a background color 
+  # to make it look professional (Adaptive Icons)
+  adaptive_icon_background: "#8967B3" # Using your splash color
+  adaptive_icon_foreground: "assets/images/1000005407.jpg"
+  
+
+
+flutter_native_splash:
+  color: "#8967B3"
+  image: assets/images/image.png
+
+  android_12:
+    color: "#8967B3"
+    image: assets/images/image.png
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/settings - alt2.svg
+    - assets/images/logo.png
+    - assets/jobs.json
+    - assets/images/icon.png  # Ensure this is listed
+    - assets/icons/           # This includes everything in the assets root
+
+  fonts:
+    - family: Pretendard
+      fonts:
+        - asset: assets/fonts/PretendardVariable.ttf
+        - asset: assets/fonts/Pretendard-Bold.ttf
+        - asset: assets/fonts/Pretendard-SemiBold.ttf
+        - asset: assets/fonts/Pretendard-Medium.ttf
+        - asset: assets/fonts/Pretendard-Regular.ttf
+        - asset: assets/fonts/Pretendard-Light.ttf
+        - asset: assets/fonts/Pretendard-Thin.ttf 
+        - asset: assets/fonts/Pretendard-ExtraBold.ttf
+        - asset: assets/fonts/Pretendard-ExtraLight.ttf
+        
+  
